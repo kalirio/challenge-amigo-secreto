@@ -5,6 +5,8 @@ function adicionarAmigo() {
     if (listaAmigos.includes(nomeAdicionado)) {
         alert("Esse amigo já foi adicionado.");
         document.getElementById("amigo").value = "";
+    } else if (nomeAdicionado == "") {
+        alert("Digite um nome.");
     } else {
         listaAmigos.push(nomeAdicionado);
         document.getElementById("amigo").value = "";
